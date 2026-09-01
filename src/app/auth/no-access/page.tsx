@@ -10,16 +10,16 @@ export default function NoAccessPage() {
           That account is not on the list
         </h1>
         <p className="mt-3 text-sm text-muted">
-          This dashboard is limited to three approved Google accounts. If you
-          think yours should be one of them, ask whoever runs the board to add
-          your address to <code className="text-foreground">app_members</code> in
+          This dashboard is limited to three approved accounts. If you think
+          yours should be one of them, ask whoever runs the board to add your
+          address to <code className="text-foreground">app_members</code> in
           Supabase.
         </p>
         <Link
           href="/login"
           className="mt-6 inline-block text-sm font-medium text-accent hover:underline"
         >
-          Try a different account
+          Back to sign in
         </Link>
       </div>
     </main>

@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 
-import { GoogleSignInButton } from "@/components/google-sign-in-button";
+import { SignInForm } from "@/components/sign-in-form";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata = { title: "Sign in · Carrom" };
@@ -21,10 +21,9 @@ export default async function LoginPage() {
         <CarromMark />
         <h1 className="mt-6 text-2xl font-semibold tracking-tight">Carrom Points</h1>
         <p className="mt-2 mb-8 text-sm text-muted">
-          Seasons, boards and standings for our table. Sign in with an approved
-          Google account.
+          Seasons, boards and standings for our table.
         </p>
-        <GoogleSignInButton />
+        <SignInForm />
       </div>
     </main>
   );
